@@ -2,8 +2,3 @@
 
 Start with the core concepts:
 
-Variables and Data Types: int, float, str, bool
-
-Operators: +, -, *, /, %, ==, !=, etc.
-
-Control Flow:

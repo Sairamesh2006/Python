@@ -1,0 +1,10 @@
+profile
+roll no:246K11. Understand the Basics
+
+Start with the core concepts:
+
+Variables and Data Types: int, float, str, bool
+
+Operators: +, -, *, /, %, ==, !=, etc.
+
+Control Flow:
